@@ -1,2 +1,2 @@
 # chatgpt-plus-upgrade-guide
-2026 最新前沿 AI 工具升级教程与购买指南。三羊商城 (3sun.cc) 提供 ChatGPT 独享账号、TG 高级会员等数字虚拟商品特惠自动发卡服务。
+ 三羊商城 (3sun.cc) 官方指南：为您提供稳定靠谱的 ChatGPT Plus、Gemini、Claude Pro 等 AI 大模型账号特惠订阅，以及 Telegram Premium 会员安全代充服务。
